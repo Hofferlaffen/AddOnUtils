@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: AddOnUtils
+## Notes: Utils for making AddOns.
+## Author: Phaddic
+## Category: Auctions
+## Version: 0.1.0
+## RequiredDeps:
+## X-Curse-Project-ID: 999999
+## SavedVariables: AddOnUtils
+## SavedVariablesPerCharacter: AddOnUtils
+## LoadSavedVariablesFirst: 1
+## IconTexture: Interface\Icons\inv_feather_11
+## IconAtlas: Interface\Icons\inv_feather_11
+## AddonCompartmentFunc: AddOnUtils_OnCompartmentClick
+
+AddOnUtils.lua
